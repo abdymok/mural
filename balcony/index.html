@@ -9,6 +9,8 @@
   body{display:grid;place-items:center}
   img{display:block;width:100vw;height:100dvh;object-fit:cover}
   .rotate{display:none;color:#fff;font:14px/1.4 Georgia,serif;letter-spacing:.04em;text-align:center;padding:24px}
+  .rotate p{margin:0 0 12px}
+  .rotate-home{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;color:#fff;font:12px/1 Arial,sans-serif;letter-spacing:.08em;text-decoration:underline;text-underline-offset:4px}
   @media (orientation:portrait){
     img{display:none}
     .rotate{display:block}
@@ -17,6 +19,6 @@
 </head>
 <body>
 <img src="kyiv-balcony.jpg" alt="Panoramic view of Kyiv from a balcony">
-<div class="rotate">Please turn your phone sideways to view the panorama.</div>
+<div class="rotate"><p>Please turn your phone sideways to view the panorama.</p><a class="rotate-home" href="/collection/">collection</a></div>
 </body>
 </html>
