@@ -9,3 +9,8 @@ The source is the 67 image files in this repository and the 67 corresponding Sub
 Live site: https://abdymok.github.io/mural/
 
 Repository: https://github.com/abdymok/mural
+
+
+## Balcony view
+
+This repository also serves the separate [Kyiv balcony panorama](https://abdymok.github.io/mural/balcony/), from `balcony/index.html` and `balcony/kyiv-balcony.jpg`. It is a second page within the same repository, not a separate repository. The panorama is intended for landscape viewing; the portrait layout asks visitors to rotate the phone.
